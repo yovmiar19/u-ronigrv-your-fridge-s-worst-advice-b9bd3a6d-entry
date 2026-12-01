@@ -1,15 +1,18 @@
 // Your Fridge's Worst Advice — make.fun entry
 // One line of terrible advice from a smart home device to its owner.
 //
-// Gate-1 pick #1 (Opus): a "Security tip" from the smart lock/door device —
-// the twist (your ex's birthday as the door code) lands at the very end.
-// Comma version, exactly as chosen; do not swap the comma for an em-dash.
+// Gate-2 revision (Opus): "set my code" makes the smart lock itself the
+// speaker — the device's own voice, so the judge never has to guess who
+// is giving the advice. The lock is calmly helpful about its own setup;
+// the twist (your ex's birthday as the code) lands at the very end, on
+// "forget". Comma version, exactly as chosen; do not swap the comma for
+// an em-dash.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Security tip: make your door code your ex's birthday, it's the one number you'll never forget.";
+  "Security tip: set my code to your ex's birthday, it's the one number you'll never forget.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const outFile = join(outDir, "entry.txt");
